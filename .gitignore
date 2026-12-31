@@ -1,0 +1,12 @@
+node_modules/
+.bun-cache/
+client/dist/
+server/dist/
+app.db
+app.db-*
+blobs/
+audits/
+.harness/
+.space-build/
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,8 @@
+{
+  "description": "An AI company operations space for Muse: you assign tasks, your assistant dispatches them to trades (research, writing, development, operations, QA) in a living 3D office, with a per-robot task board, blocked-task escalation, and a delivery log.",
+  "entry": "client/dist/index.html",
+  "name": "AI 公司",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-company"
+}

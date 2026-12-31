@@ -1,0 +1,25 @@
+AI Company
+Copyright 2026 The AI Company contributors
+
+This product includes software developed as an original implementation
+for the Muse personal-agent platform.
+
+Inspiration and attribution
+---------------------------
+- The visual style (fresh, bright, formal enterprise office; large
+  numbers first; trade-coloured icon squares) was inspired by a
+  community-shared Muse workspace design seen on Douyin. Only layout,
+  colour, and function structure were borrowed as inspiration; no code,
+  copy, images, or data from that work are included.
+- The gameplay ideas (click an employee to summon them to the dispatch
+  desk, employees greeting/yielding to each other, a leisure corner,
+  live activity labels, follow camera) were inspired by the open-source
+  project "AI-Team-Office-Muse". This is an original implementation;
+  no code, copy, or character names from that project are included.
+
+Third-party components
+----------------------
+This space runs on the Muse runtime (@hatch/space-sdk, provided by the
+platform) and uses three.js, React, TanStack Query, Drizzle ORM,
+Lucide icons, Recharts, Tailwind CSS, and Zod, each under its own
+license. See package.json for versions.
